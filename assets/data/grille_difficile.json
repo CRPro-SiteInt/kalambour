@@ -4,196 +4,196 @@
   "cases": [
     [
       null,
-      "C",
-      "A",
-      "L",
-      "M",
+      "H",
+      "E",
       "A",
       "R",
+      "S",
+      "T",
       null,
       null,
       null,
-      "O",
-      "K",
-      "I"
-    ],
-    [
-      "B",
-      "A",
-      "L",
-      "E",
-      "I",
-      "N",
-      "E",
-      null,
-      "F",
-      "A",
-      "C",
+      "G",
       "O",
       "N"
     ],
     [
-      "R",
-      "I",
-      "T",
-      "A",
-      "L",
-      "I",
-      "N",
-      null,
       "B",
-      "R",
-      "E",
+      "A",
       "N",
-      "T"
-    ],
-    [
-      "A",
-      "L",
-      "E",
-      null,
-      null,
-      "M",
-      "A",
-      "R",
-      "I",
-      "N",
-      "A",
       "D",
+      "E",
+      "A",
+      "U",
+      null,
+      "U",
+      "S",
+      "U",
+      "R",
       "E"
     ],
     [
       "I",
-      "L",
-      "S",
+      "N",
+      "T",
+      "E",
+      "R",
+      "N",
+      "E",
       null,
-      null,
+      "G",
+      "A",
       "E",
       "T",
-      "A",
-      null,
-      null,
-      "N",
-      "O",
-      "R"
+      "A"
     ],
     [
+      "C",
+      "O",
+      "R",
+      null,
+      null,
+      "T",
+      "R",
+      "A",
+      "H",
+      "I",
       "S",
       "O",
-      "S",
-      "I",
+      "N"
+    ],
+    [
       "E",
+      "V",
+      "A",
+      null,
       null,
       "A",
+      "I",
       "L",
+      null,
+      null,
+      "T",
+      "N",
+      "T"
+    ],
+    [
+      "P",
+      "R",
+      "I",
+      "A",
+      "M",
+      null,
+      "E",
       "L",
-      "O",
+      "U",
+      "E",
       null,
       null,
       null
     ],
     [
-      "E",
-      "T",
+      "S",
       "E",
       "N",
-      "D",
-      "U",
-      null,
-      "F",
-      "A",
-      "U",
-      "C",
+      "I",
       "O",
-      "N"
+      "R",
+      null,
+      "O",
+      "R",
+      "T",
+      "E",
+      "I",
+      "L"
     ],
     [
       null,
       null,
       null,
-      "T",
-      "O",
-      "P",
-      null,
-      null,
-      "V",
+      "L",
       "E",
+      "A",
+      null,
+      null,
+      "N",
+      "E",
+      "N",
+      "N",
+      "I"
+    ],
+    [
+      "A",
+      "M",
+      "A",
+      "L",
+      null,
+      "D",
+      "O",
+      "M",
+      "E",
+      null,
+      "T",
+      "S",
+      "S"
+    ],
+    [
+      "M",
+      "I",
       "R",
-      "B",
+      "E",
+      null,
+      null,
+      "S",
+      "O",
+      "S",
+      null,
+      "R",
+      "E",
+      "I"
+    ],
+    [
+      "P",
+      "L",
+      "E",
+      "U",
+      "V",
+      "O",
+      "I",
+      "R",
+      null,
+      "C",
+      "A",
+      "R",
       "E"
     ],
     [
-      "C",
+      "L",
       "A",
-      "V",
-      "E",
-      null,
-      "S",
-      "A",
-      "P",
-      "E",
-      null,
-      "E",
       "T",
-      "C"
-    ],
-    [
-      "E",
       "R",
       "I",
       "N",
+      "E",
+      "S",
       null,
-      null,
-      "M",
-      "O",
-      "R",
-      null,
-      "T",
+      "L",
+      "I",
       "E",
       "R"
     ],
     [
+      "I",
+      "N",
+      "E",
       "S",
+      "P",
       "E",
-      "N",
-      "T",
-      "I",
-      "N",
-      "E",
-      "L",
-      null,
-      "L",
-      "I",
-      "N",
-      "O"
-    ],
-    [
-      "A",
-      "N",
-      "G",
-      "E",
-      "L",
-      "I",
-      "N",
-      "A",
-      null,
-      "A",
-      "N",
-      "I",
-      "S"
-    ],
-    [
       "R",
+      "E",
+      null,
       "E",
       "T",
-      "R",
-      "A",
-      "C",
-      "E",
-      "R",
-      null,
-      "M",
-      "E",
       "R",
       "E"
     ]
@@ -205,8 +205,8 @@
       "row": 0,
       "col": 1,
       "length": 6,
-      "reponse": "CALMAR",
-      "indice": "Étui de plumes à écrire."
+      "reponse": "HEARST",
+      "indice": "Petite ville francophone du nord de l'Ontario fondée au début du XXᵉ siècle."
     },
     {
       "number": 1,
@@ -214,8 +214,8 @@
       "row": 0,
       "col": 1,
       "length": 7,
-      "reponse": "CAILLOT",
-      "indice": "Petite masse de liquide coagulé."
+      "reponse": "HANOVRE",
+      "indice": "Ville, commune et arrondissement d’Allemagne, capitale de la Basse-Saxe, au bord du…"
     },
     {
       "number": 2,
@@ -223,8 +223,8 @@
       "row": 0,
       "col": 2,
       "length": 7,
-      "reponse": "ALTESSE",
-      "indice": "Titre d’honneur qui se donne à différents princes, en parlant et en écrivant."
+      "reponse": "ENTRAIN",
+      "indice": "Ardeur à faire quelque chose, gaieté naturelle et communicative ; bonne humeur …"
     },
     {
       "number": 3,
@@ -232,8 +232,8 @@
       "row": 0,
       "col": 3,
       "length": 3,
-      "reponse": "LEA",
-      "indice": "Pronom représentant la personne dont on parle et dont le genre est inconnu ou non-binaire."
+      "reponse": "ADE",
+      "indice": "Assurance que contracte une personne pour garantir un emprunt en cas de décès."
     },
     {
       "number": 4,
@@ -241,8 +241,8 @@
       "row": 0,
       "col": 4,
       "length": 3,
-      "reponse": "MIL",
-      "indice": "Variante orthographique de mille."
+      "reponse": "RER",
+      "indice": "Réseau express régional, un chemin de fer desservant l’Île-de-France, en France."
     },
     {
       "number": 5,
@@ -250,8 +250,8 @@
       "row": 0,
       "col": 5,
       "length": 5,
-      "reponse": "ANIME",
-      "indice": "Petite cuirasse composée de lames de métal, utilisée au Moyen Âge."
+      "reponse": "SANTA",
+      "indice": "Père Noël."
     },
     {
       "number": 6,
@@ -259,8 +259,8 @@
       "row": 0,
       "col": 6,
       "length": 6,
-      "reponse": "RENATA",
-      "indice": "Variante de Renée."
+      "reponse": "TUERIE",
+      "indice": "Carnage ; massacre."
     },
     {
       "number": 7,
@@ -268,8 +268,8 @@
       "row": 0,
       "col": 10,
       "length": 3,
-      "reponse": "OKI",
-      "indice": "Variante de OK."
+      "reponse": "GON",
+      "indice": "Symbole du grade, unité de mesure d’angle plan."
     },
     {
       "number": 7,
@@ -277,8 +277,8 @@
       "row": 0,
       "col": 10,
       "length": 5,
-      "reponse": "OCEAN",
-      "indice": "Immense étendue d'eau salée"
+      "reponse": "GUEST",
+      "indice": "Personne invitée à titre exceptionnel, par exemple dans un épisode de série télévisée"
     },
     {
       "number": 8,
@@ -286,8 +286,8 @@
       "row": 0,
       "col": 11,
       "length": 5,
-      "reponse": "KONDO",
-      "indice": "Sanctuaire bouddhiste."
+      "reponse": "ORTON",
+      "indice": "Paroisse civile d’Angleterre située dans le district de Cité de Carlisle."
     },
     {
       "number": 9,
@@ -295,8 +295,8 @@
       "row": 0,
       "col": 12,
       "length": 5,
-      "reponse": "INTER",
-      "indice": "Utilisé autrefois pour désigner le réseau téléphonique interurbain."
+      "reponse": "NEANT",
+      "indice": "État d’inexistence des êtres et des choses."
     },
     {
       "number": 10,
@@ -304,8 +304,8 @@
       "row": 1,
       "col": 0,
       "length": 7,
-      "reponse": "BALEINE",
-      "indice": "Espèce de grand cétacé dont la mâchoire supérieure est souvent garnie de lames cornées et…"
+      "reponse": "BANDEAU",
+      "indice": "Bande qui sert à ceindre le front et la tête."
     },
     {
       "number": 10,
@@ -313,8 +313,8 @@
       "row": 1,
       "col": 0,
       "length": 6,
-      "reponse": "BRAISE",
-      "indice": "Bois réduit en charbons ardents."
+      "reponse": "BICEPS",
+      "indice": "Muscle dont la partie supérieure est divisée en deux : soit biceps brachial ou biceps…"
     },
     {
       "number": 11,
@@ -322,8 +322,8 @@
       "row": 1,
       "col": 8,
       "length": 5,
-      "reponse": "FACON",
-      "indice": "Action de faire ; usité en ce sens seulement avec la préposition de, dans le style…"
+      "reponse": "USURE",
+      "indice": "Intérêt, profit qu’on exige d’un argent ou d’une marchandise prêtée, au-dessus du taux…"
     },
     {
       "number": 11,
@@ -331,8 +331,8 @@
       "row": 1,
       "col": 8,
       "length": 3,
-      "reponse": "FBI",
-      "indice": "Principal service fédéral de police judiciaire des États-Unis."
+      "reponse": "UGH",
+      "indice": "Mot utilisé pour indiquer la sagesse prêtée aux Indiens d’Amérique du Nord, souvent en…"
     },
     {
       "number": 12,
@@ -340,8 +340,8 @@
       "row": 1,
       "col": 9,
       "length": 3,
-      "reponse": "ARN",
-      "indice": "Acide ribonucléique."
+      "reponse": "SAI",
+      "indice": "Nom vernaculaire de certains singes d’Amérique centrale et d’Amérique du Sud appartenant…"
     },
     {
       "number": 13,
@@ -349,8 +349,8 @@
       "row": 2,
       "col": 0,
       "length": 7,
-      "reponse": "RITALIN",
-      "indice": "Nom commercial du méthylphénidate ou MPH, une phényléthylamine (famille des amphétamines)…"
+      "reponse": "INTERNE",
+      "indice": "Qui est en dedans, qui appartient au dedans du corps."
     },
     {
       "number": 14,
@@ -358,8 +358,8 @@
       "row": 2,
       "col": 8,
       "length": 5,
-      "reponse": "BRENT",
-      "indice": "Pétrole issu d'un mélange de la production de 19 champs de pétrole situés en mer du Nord."
+      "reponse": "GAETA",
+      "indice": "Variante de Gaète."
     },
     {
       "number": 15,
@@ -367,8 +367,8 @@
       "row": 3,
       "col": 0,
       "length": 3,
-      "reponse": "ALE",
-      "indice": "Bière blonde anglaise légère, fabriquée avec du malt peu torréfié."
+      "reponse": "COR",
+      "indice": "(toujours employé au pluriel) Andouiller."
     },
     {
       "number": 16,
@@ -376,8 +376,8 @@
       "row": 3,
       "col": 5,
       "length": 8,
-      "reponse": "MARINADE",
-      "indice": "Liquide assaisonné, souvent à base d’huile, dans lequel sont mis à tremper, quelques…"
+      "reponse": "TRAHISON",
+      "indice": "Action d’une personne qui trahit."
     },
     {
       "number": 17,
@@ -385,8 +385,8 @@
       "row": 3,
       "col": 7,
       "length": 4,
-      "reponse": "RALF",
-      "indice": "Groupe de mercenaires d’origine roumaine, ayant notamment agit en République démocratique…"
+      "reponse": "ALLO",
+      "indice": "Variante orthographique de allô."
     },
     {
       "number": 18,
@@ -394,8 +394,8 @@
       "row": 4,
       "col": 0,
       "length": 3,
-      "reponse": "ILS",
-      "indice": "Pronom clitique de la troisième personne du pluriel sujet, quand on parle d’un groupe…"
+      "reponse": "EVA",
+      "indice": "164ᵉ astéroïde, découvert en 1876 par Paul-Pierre Henry."
     },
     {
       "number": 19,
@@ -403,8 +403,8 @@
       "row": 4,
       "col": 5,
       "length": 3,
-      "reponse": "ETA",
-      "indice": "Organisation terroriste armée basque indépendantiste d’inspiration marxiste."
+      "reponse": "AIL",
+      "indice": "Espèce de plante à bulbe de la famille des liliacées (classification classique) ou des…"
     },
     {
       "number": 20,
@@ -412,8 +412,8 @@
       "row": 4,
       "col": 10,
       "length": 3,
-      "reponse": "NOR",
-      "indice": "Variante de Nour ; prénom épicène arabe."
+      "reponse": "TNT",
+      "indice": "Télévision numérique terrestre."
     },
     {
       "number": 21,
@@ -421,8 +421,8 @@
       "row": 5,
       "col": 0,
       "length": 5,
-      "reponse": "SOSIE",
-      "indice": "Personne qui a une parfaite ressemblance avec une autre."
+      "reponse": "PRIAM",
+      "indice": "Roi de Troie, mari d’Hécube, père d’Hector, Hélénos, Pâris, Polyxène, Cassandre, etc.…"
     },
     {
       "number": 22,
@@ -430,8 +430,8 @@
       "row": 5,
       "col": 3,
       "length": 8,
-      "reponse": "INTENTER",
-      "indice": "Diriger contre quelqu’un un procès, une accusation."
+      "reponse": "AILLEURS",
+      "indice": "En un autre lieu."
     },
     {
       "number": 23,
@@ -439,8 +439,8 @@
       "row": 5,
       "col": 4,
       "length": 3,
-      "reponse": "EDO",
-      "indice": "Ancienne ville japonaise de l’île d’Honshu, sise au bord de la baie au sud de la plaine…"
+      "reponse": "MOE",
+      "indice": "Maîtrise d’œuvre."
     },
     {
       "number": 24,
@@ -448,8 +448,8 @@
       "row": 5,
       "col": 6,
       "length": 4,
-      "reponse": "ALLO",
-      "indice": "Variante orthographique de allô."
+      "reponse": "ELUE",
+      "indice": "Femme élue."
     },
     {
       "number": 25,
@@ -457,8 +457,8 @@
       "row": 5,
       "col": 8,
       "length": 5,
-      "reponse": "LAVER",
-      "indice": "Nettoyer avec de l’eau, pure ou savonneuse ou de lessive, ou, avec tout autre liquide."
+      "reponse": "URNES",
+      "indice": "Pluriel d’urne."
     },
     {
       "number": 26,
@@ -466,8 +466,8 @@
       "row": 5,
       "col": 9,
       "length": 3,
-      "reponse": "OUE",
-      "indice": "Oie."
+      "reponse": "ETE",
+      "indice": "Saison la plus chaude"
     },
     {
       "number": 27,
@@ -475,8 +475,8 @@
       "row": 6,
       "col": 0,
       "length": 6,
-      "reponse": "ETENDU",
-      "indice": "Grand, large, vaste."
+      "reponse": "SENIOR",
+      "indice": "Qui concerne les joueurs adultes, généralement de plus de 20 ans et de moins de 45 ans."
     },
     {
       "number": 28,
@@ -484,8 +484,8 @@
       "row": 6,
       "col": 5,
       "length": 3,
-      "reponse": "UPS",
-      "indice": "Nom d’une société de transport postal, en particulier de colis."
+      "reponse": "RAD",
+      "indice": "Unité de mesure de dose absorbée valant 0,01 gray."
     },
     {
       "number": 29,
@@ -493,8 +493,8 @@
       "row": 6,
       "col": 7,
       "length": 6,
-      "reponse": "FAUCON",
-      "indice": "Rapace diurne falconiformes du genre Falco au sein de la famille des falconidés (les…"
+      "reponse": "ORTEIL",
+      "indice": "Doigt du pied, chez les humains et les primates."
     },
     {
       "number": 30,
@@ -502,8 +502,8 @@
       "row": 6,
       "col": 10,
       "length": 7,
-      "reponse": "CRETINE",
-      "indice": "Celle qui est affectée de crétinisme ou, par extension, de myxœdème congénital."
+      "reponse": "ENTRAIT",
+      "indice": "Poutre transversale qui porte, dans une ferme de comble, les arbalétriers et le poinçon."
     },
     {
       "number": 31,
@@ -511,8 +511,8 @@
       "row": 6,
       "col": 11,
       "length": 7,
-      "reponse": "OBTENIR",
-      "indice": "Se faire accorder par tel ou tel moyen une chose que l’on désire."
+      "reponse": "INSERER",
+      "indice": "Introduire une chose dans une autre de façon qu’elle forme un tout avec elle."
     },
     {
       "number": 32,
@@ -520,8 +520,8 @@
       "row": 6,
       "col": 12,
       "length": 7,
-      "reponse": "NECROSE",
-      "indice": "Mortification ; altération, dégénérescence de cellules, de tissus qui aboutit à leur mort."
+      "reponse": "LISIERE",
+      "indice": "Ce qui termine des deux côtés la largeur d’une étoffe ; la partie où la trame s’est…"
     },
     {
       "number": 33,
@@ -529,8 +529,8 @@
       "row": 7,
       "col": 3,
       "length": 3,
-      "reponse": "TOP",
-      "indice": "Le meilleur."
+      "reponse": "LEA",
+      "indice": "Pronom représentant la personne dont on parle et dont le genre est inconnu ou non-binaire."
     },
     {
       "number": 34,
@@ -538,8 +538,8 @@
       "row": 7,
       "col": 8,
       "length": 5,
-      "reponse": "VERBE",
-      "indice": "Partie du discours qui exprime soit une action faite ou supportée par le sujet, soit un…"
+      "reponse": "NENNI",
+      "indice": "ou Expression négative qu’on emploie pour marquer un refus catégorique ou encore par…"
     },
     {
       "number": 35,
@@ -547,8 +547,8 @@
       "row": 8,
       "col": 0,
       "length": 4,
-      "reponse": "CAVE",
-      "indice": "Creux, non plein."
+      "reponse": "AMAL",
+      "indice": "Langue parlée en Papouasie-Nouvelle-Guinée, dans le Sandaun, sur la rivière Wagana, près…"
     },
     {
       "number": 35,
@@ -556,8 +556,8 @@
       "row": 8,
       "col": 0,
       "length": 5,
-      "reponse": "CESAR",
-      "indice": "Empereur ; autocrate ; dictateur."
+      "reponse": "AMPLI",
+      "indice": "Amplificateur (tous sens)."
     },
     {
       "number": 36,
@@ -565,8 +565,8 @@
       "row": 8,
       "col": 1,
       "length": 5,
-      "reponse": "ARENE",
-      "indice": "Sable ; gravier."
+      "reponse": "MILAN",
+      "indice": "Oiseau de proie rapace diurne à queue fourchue."
     },
     {
       "number": 37,
@@ -574,8 +574,8 @@
       "row": 8,
       "col": 2,
       "length": 5,
-      "reponse": "VINGT",
-      "indice": "Dix-neuf plus un, soit deux fois dix, adjectif numéral cardinal correspondant au nombre…"
+      "reponse": "ARETE",
+      "indice": "Épouse et nièce d’Alcinous."
     },
     {
       "number": 38,
@@ -583,8 +583,8 @@
       "row": 8,
       "col": 5,
       "length": 4,
-      "reponse": "SAPE",
-      "indice": "Grande faucille anciennement utilisée dans le nord de la France pour les moissons."
+      "reponse": "DOME",
+      "indice": "Ouvrage en forme de coupe renversée, qui surmonte un grand édifice."
     },
     {
       "number": 39,
@@ -592,8 +592,8 @@
       "row": 8,
       "col": 6,
       "length": 5,
-      "reponse": "AMENE",
-      "indice": "Ordre, mandat d’amener."
+      "reponse": "OSIER",
+      "indice": "Petit saule dont les jets ou scions sont fort pliants et propres à faire des liens, des…"
     },
     {
       "number": 40,
@@ -601,8 +601,8 @@
       "row": 8,
       "col": 7,
       "length": 5,
-      "reponse": "POLAR",
-      "indice": "Œuvre de fiction à thème policier, et en particulier roman policier."
+      "reponse": "MORSE",
+      "indice": "Espèce de mammifère marin amphibie très grand, vivant autour du pôle Nord, à allure…"
     },
     {
       "number": 41,
@@ -610,8 +610,8 @@
       "row": 8,
       "col": 10,
       "length": 3,
-      "reponse": "ETC",
-      "indice": "Variante orthographique de etc."
+      "reponse": "TSS",
+      "indice": "Bruit d’agacement ou de désapprobation produit à l’aide d’un clic dental, transcrite /ǀ/…"
     },
     {
       "number": 42,
@@ -619,8 +619,8 @@
       "row": 9,
       "col": 0,
       "length": 4,
-      "reponse": "ERIN",
-      "indice": "Mauvaise orthographe de Érin"
+      "reponse": "MIRE",
+      "indice": "Sorte de bouton placé vers l’extrémité d’une arme à feu, d'un jalon, etc., et qui sert à…"
     },
     {
       "number": 43,
@@ -628,8 +628,8 @@
       "row": 9,
       "col": 6,
       "length": 3,
-      "reponse": "MOR",
-      "indice": "Humus formé en milieu anaérobie (anaérobiose), riche en polyphénols."
+      "reponse": "SOS",
+      "indice": "Signal de détresse et demande d’assistance immédiate."
     },
     {
       "number": 44,
@@ -637,8 +637,8 @@
       "row": 9,
       "col": 10,
       "length": 3,
-      "reponse": "TER",
-      "indice": "Une troisième fois."
+      "reponse": "REI",
+      "indice": "Saluez !"
     },
     {
       "number": 45,
@@ -646,8 +646,8 @@
       "row": 10,
       "col": 0,
       "length": 8,
-      "reponse": "SENTINEL",
-      "indice": "Sentinelle."
+      "reponse": "PLEUVOIR",
+      "indice": "Tomber du ciel, en parlant de l’eau des nuages."
     },
     {
       "number": 46,
@@ -655,8 +655,8 @@
       "row": 10,
       "col": 4,
       "length": 3,
-      "reponse": "ILA",
-      "indice": "Langue bantoue parlée en Zambie."
+      "reponse": "VIP",
+      "indice": "Personne généralement considérée comme plus importante que les autres."
     },
     {
       "number": 47,
@@ -664,8 +664,8 @@
       "row": 10,
       "col": 5,
       "length": 3,
-      "reponse": "NIC",
-      "indice": "Nid."
+      "reponse": "ONE",
+      "indice": "Service public créé en 1919 en pleine Première guerre mondiale qui avait pour mission…"
     },
     {
       "number": 48,
@@ -673,8 +673,8 @@
       "row": 10,
       "col": 9,
       "length": 4,
-      "reponse": "LINO",
-      "indice": "Linoléum."
+      "reponse": "CARE",
+      "indice": "Entaille faite dans le pin pour recueillir la gemme."
     },
     {
       "number": 48,
@@ -682,8 +682,8 @@
       "row": 10,
       "col": 9,
       "length": 3,
-      "reponse": "LAM",
-      "indice": "Bourg et commune d’Allemagne, située en Bavière."
+      "reponse": "CLE",
+      "indice": "Elle ouvre la porte"
     },
     {
       "number": 49,
@@ -691,8 +691,8 @@
       "row": 11,
       "col": 0,
       "length": 8,
-      "reponse": "ANGELINA",
-      "indice": "Astéroïde découvert par Ernst Wilhelm Tempel."
+      "reponse": "LATRINES",
+      "indice": "Lieu où l’on satisfait les besoins naturels, toilettes."
     },
     {
       "number": 50,
@@ -700,8 +700,8 @@
       "row": 11,
       "col": 9,
       "length": 4,
-      "reponse": "ANIS",
-      "indice": "Plante odoriférante de la famille des ombellifères, qui porte une graine de même nom…"
+      "reponse": "LIER",
+      "indice": "Serrer avec une corde ou avec toute autre chose flexible."
     },
     {
       "number": 51,
@@ -709,8 +709,8 @@
       "row": 12,
       "col": 0,
       "length": 8,
-      "reponse": "RETRACER",
-      "indice": "Tracer de nouveau ou d’une manière nouvelle."
+      "reponse": "INESPERE",
+      "indice": "Qui est imprévu, qu’on n’espérait pas."
     },
     {
       "number": 52,
@@ -718,12 +718,12 @@
       "row": 12,
       "col": 9,
       "length": 4,
-      "reponse": "MERE",
-      "indice": "Elle a donné la vie"
+      "reponse": "ETRE",
+      "indice": "Verbe d'existence, le plus utilisé en français"
     }
   ],
   "mots_non_places": [],
   "remplissage": 82.2,
   "niveau": "difficile",
-  "date": "2026-09-01"
+  "date": "2026-12-01"
 }

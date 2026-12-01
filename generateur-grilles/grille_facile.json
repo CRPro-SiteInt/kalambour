@@ -3,84 +3,84 @@
   "hauteur": 8,
   "cases": [
     [
-      "V",
+      "P",
       "E",
-      "R",
+      "U",
       null,
-      "K",
+      "T",
       "I",
+      "C",
+      "O"
+    ],
+    [
+      "I",
+      "T",
       "S",
+      null,
+      "A",
+      "N",
+      "I",
       "S"
     ],
     [
-      "E",
-      "T",
-      "A",
-      null,
-      "I",
-      "N",
-      "C",
-      "A"
-    ],
-    [
-      "L",
-      "O",
-      "K",
-      null,
-      "T",
       "S",
       "A",
-      "R"
+      "E",
+      null,
+      "F",
+      "I",
+      "A",
+      "T"
     ],
     [
+      "E",
       "U",
-      "N",
-      "I",
       "R",
-      null,
       "O",
-      "N",
+      null,
+      "T",
+      "O",
       "I"
     ],
     [
       null,
       null,
       null,
+      "V",
+      "O",
       "I",
-      "B",
-      "M",
       null,
       null
     ],
     [
+      "P",
+      "L",
+      "A",
+      "I",
+      "D",
       "A",
       "N",
-      "A",
+      "T"
+    ],
+    [
       "C",
       "O",
-      "N",
+      "R",
       "D",
+      "E",
+      "L",
+      "I",
       "A"
     ],
     [
-      "M",
-      "O",
-      "B",
-      "I",
-      "L",
-      "I",
-      "E",
-      "R"
-    ],
-    [
-      "E",
-      "R",
+      "P",
       "I",
       "N",
+      "E",
       null,
       "E",
-      "S",
-      "E"
+      "P",
+      "I"
     ]
   ],
   "mots": [
@@ -90,8 +90,8 @@
       "row": 0,
       "col": 0,
       "length": 3,
-      "reponse": "VER",
-      "indice": "Animal invertébré long et rampant au corps cylindrique, sans membres articulés et qui…"
+      "reponse": "PEU",
+      "indice": "Presque pas ; pas beaucoup."
     },
     {
       "number": 1,
@@ -99,8 +99,8 @@
       "row": 0,
       "col": 0,
       "length": 4,
-      "reponse": "VELU",
-      "indice": "Qui est couvert de poils."
+      "reponse": "PISE",
+      "indice": "Matériau de construction fabriqué à partir de terre argileuse délayée, à laquelle sont…"
     },
     {
       "number": 2,
@@ -108,8 +108,8 @@
       "row": 0,
       "col": 1,
       "length": 4,
-      "reponse": "ETON",
-      "indice": "Langue bantoue issue du groupe linguistique pahouin (fang-beti-bulu) parlée dans le…"
+      "reponse": "ETAU",
+      "indice": "Instrument dont se servent les ouvriers pour tenir fermes et serrés les objets qu’ils…"
     },
     {
       "number": 3,
@@ -117,8 +117,8 @@
       "row": 0,
       "col": 2,
       "length": 4,
-      "reponse": "RAKI",
-      "indice": "Eau-de-vie généralement parfumée à l’anis des pays du Proche-Orient (arak en Syrie et…"
+      "reponse": "USER",
+      "indice": "Détériorer par l’usage."
     },
     {
       "number": 4,
@@ -126,8 +126,8 @@
       "row": 0,
       "col": 4,
       "length": 4,
-      "reponse": "KISS",
-      "indice": "Baiser, bisou."
+      "reponse": "TICO",
+      "indice": "Costaricien."
     },
     {
       "number": 4,
@@ -135,8 +135,8 @@
       "row": 0,
       "col": 4,
       "length": 3,
-      "reponse": "KIT",
-      "indice": "Panoplie, fourniment, attirail, équipement."
+      "reponse": "TAF",
+      "indice": "Travail à faire."
     },
     {
       "number": 5,
@@ -144,8 +144,8 @@
       "row": 0,
       "col": 5,
       "length": 8,
-      "reponse": "INSOMNIE",
-      "indice": "Absence involontaire de sommeil, difficulté à s’endormir."
+      "reponse": "INITIALE",
+      "indice": "Première lettre d’un mot, d’un nom, d’un prénom."
     },
     {
       "number": 6,
@@ -153,8 +153,8 @@
       "row": 0,
       "col": 6,
       "length": 4,
-      "reponse": "SCAN",
-      "indice": "Scanner, examen radiologique."
+      "reponse": "CIAO",
+      "indice": "Au revoir."
     },
     {
       "number": 7,
@@ -162,8 +162,8 @@
       "row": 0,
       "col": 7,
       "length": 4,
-      "reponse": "SARI",
-      "indice": "Robe traditionnelle des femmes en Inde."
+      "reponse": "OSTI",
+      "indice": "Variante orthographique de ostie."
     },
     {
       "number": 8,
@@ -171,8 +171,8 @@
       "row": 1,
       "col": 0,
       "length": 3,
-      "reponse": "ETA",
-      "indice": "Organisation terroriste armée basque indépendantiste d’inspiration marxiste."
+      "reponse": "ITS",
+      "indice": "Infection transmise sexuellement."
     },
     {
       "number": 9,
@@ -180,8 +180,8 @@
       "row": 1,
       "col": 4,
       "length": 4,
-      "reponse": "INCA",
-      "indice": "Relatif à l’histoire et à la civilisation précolombienne des Incas."
+      "reponse": "ANIS",
+      "indice": "Plante odoriférante de la famille des ombellifères, qui porte une graine de même nom…"
     },
     {
       "number": 10,
@@ -189,8 +189,8 @@
       "row": 2,
       "col": 0,
       "length": 3,
-      "reponse": "LOK",
-      "indice": "Variante de looch."
+      "reponse": "SAE",
+      "indice": "Système d’archivage électronique."
     },
     {
       "number": 11,
@@ -198,8 +198,8 @@
       "row": 2,
       "col": 4,
       "length": 4,
-      "reponse": "TSAR",
-      "indice": "Nom donné aux anciens souverains de la Bulgarie (de 893 à 1422 et de 1908 à 1946), de la…"
+      "reponse": "FIAT",
+      "indice": "Acceptation volontaire par l’être humain de la volonté de Dieu."
     },
     {
       "number": 12,
@@ -207,8 +207,8 @@
       "row": 3,
       "col": 0,
       "length": 4,
-      "reponse": "UNIR",
-      "indice": "Joindre deux ou plusieurs choses ensemble."
+      "reponse": "EURO",
+      "indice": "Monnaie scripturale depuis 1999 et fiduciaire à partir de 2002, ayant cours dans…"
     },
     {
       "number": 13,
@@ -216,8 +216,8 @@
       "row": 3,
       "col": 3,
       "length": 5,
-      "reponse": "RICIN",
-      "indice": "Grande plante vivace arborescente de la famille des Euphorbiacées, à fleurs unisexuelles…"
+      "reponse": "OVIDE",
+      "indice": "Poète romain."
     },
     {
       "number": 14,
@@ -225,8 +225,8 @@
       "row": 3,
       "col": 5,
       "length": 3,
-      "reponse": "ONI",
-      "indice": "Créature légendaire humanoïde dotée de cornes, d’un pagne en peau de tigre et d’une…"
+      "reponse": "TOI",
+      "indice": "Pronom de la deuxième personne du singulier."
     },
     {
       "number": 15,
@@ -234,8 +234,8 @@
       "row": 4,
       "col": 3,
       "length": 3,
-      "reponse": "IBM",
-      "indice": "Indice bio-météorologique."
+      "reponse": "VOI",
+      "indice": "Interjection d’impatience."
     },
     {
       "number": 16,
@@ -243,8 +243,8 @@
       "row": 4,
       "col": 4,
       "length": 3,
-      "reponse": "BOL",
-      "indice": "Terre argileuse friable, miscible dans l’eau."
+      "reponse": "ODE",
+      "indice": "Poème lyrique (donc chanté) composé d’une strophe, d’une antistrophe et d’une épode, que…"
     },
     {
       "number": 17,
@@ -252,8 +252,8 @@
       "row": 5,
       "col": 0,
       "length": 8,
-      "reponse": "ANACONDA",
-      "indice": "Grand serpent ophidien aquatique d’Amérique du Sud qui se nourrit de mammifères et…"
+      "reponse": "PLAIDANT",
+      "indice": "Qui plaide."
     },
     {
       "number": 17,
@@ -261,8 +261,8 @@
       "row": 5,
       "col": 0,
       "length": 3,
-      "reponse": "AME",
-      "indice": "Âme."
+      "reponse": "PCP",
+      "indice": "Volet de la politique agricole commune (PAC) appliqué au secteur halieutique."
     },
     {
       "number": 18,
@@ -270,8 +270,8 @@
       "row": 5,
       "col": 1,
       "length": 3,
-      "reponse": "NOR",
-      "indice": "Variante de Nour ; prénom épicène arabe."
+      "reponse": "LOI",
+      "indice": "Règle, obligations écrites, prescrites ou tacites, auxquelles les personnes se doivent de…"
     },
     {
       "number": 19,
@@ -279,8 +279,8 @@
       "row": 5,
       "col": 2,
       "length": 3,
-      "reponse": "ABI",
-      "indice": "Interface bas niveau entre les applications et le système d’exploitation."
+      "reponse": "ARN",
+      "indice": "Acide ribonucléique."
     },
     {
       "number": 20,
@@ -288,8 +288,8 @@
       "row": 5,
       "col": 6,
       "length": 3,
-      "reponse": "DES",
-      "indice": "Article indéfini du pluriel."
+      "reponse": "NIP",
+      "indice": "PIN ; code personnel d’identification."
     },
     {
       "number": 21,
@@ -297,8 +297,8 @@
       "row": 5,
       "col": 7,
       "length": 3,
-      "reponse": "ARE",
-      "indice": "Unité de mesure de surface de terrains, égale à 100 mètres carrés."
+      "reponse": "TAI",
+      "indice": "Sorte de haute tour dressée dans les palais, pour le prestige, par les empereurs de Chine…"
     },
     {
       "number": 22,
@@ -306,8 +306,8 @@
       "row": 6,
       "col": 0,
       "length": 8,
-      "reponse": "MOBILIER",
-      "indice": "Relatif aux biens meubles."
+      "reponse": "CORDELIA",
+      "indice": "Satellite naturel de la planète Uranus."
     },
     {
       "number": 23,
@@ -315,8 +315,8 @@
       "row": 7,
       "col": 0,
       "length": 4,
-      "reponse": "ERIN",
-      "indice": "Mauvaise orthographe de Érin"
+      "reponse": "PINE",
+      "indice": "Sexe masculin, membre viril, pénis, phallus, verge, vit."
     },
     {
       "number": 24,
@@ -324,12 +324,12 @@
       "row": 7,
       "col": 5,
       "length": 3,
-      "reponse": "ESE",
-      "indice": "Est-sud-est."
+      "reponse": "EPI",
+      "indice": "Équipement de protection individuelle, permettant d’assurer la sécurité d’une personne en…"
     }
   ],
   "mots_non_places": [],
   "remplissage": 84.4,
   "niveau": "facile",
-  "date": "2026-11-01"
+  "date": "2026-12-01"
 }

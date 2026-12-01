@@ -3,124 +3,124 @@
   "hauteur": 10,
   "cases": [
     [
-      "A",
-      "M",
-      "A",
-      "N",
+      "S",
       "T",
+      "A",
+      "F",
+      "F",
       null,
+      "A",
+      "R",
       "D",
-      "E",
-      "M",
-      "O"
+      "U"
     ],
     [
-      "R",
-      "A",
+      "V",
+      "I",
       "D",
       "A",
-      "R",
+      "L",
       null,
-      "E",
-      "M",
+      "B",
       "O",
-      "I"
+      "I",
+      "S"
     ],
     [
-      "K",
-      "E",
-      "N",
-      "Z",
-      "I",
-      null,
       "P",
-      "A",
+      "R",
+      "O",
       "I",
+      "E",
+      null,
+      "A",
+      "G",
+      "E",
       "E"
     ],
     [
       null,
       null,
       null,
-      "E",
-      "P",
-      "E",
-      "E",
+      "M",
+      "U",
+      "S",
+      "T",
       null,
       null,
       null
     ],
     [
-      "T",
-      "A",
-      "D",
-      null,
       "E",
-      "T",
+      "C",
+      "O",
+      null,
       "R",
-      "I",
-      "E",
-      "R"
-    ],
-    [
-      "A",
-      "V",
-      "E",
-      null,
-      "S",
-      "A",
-      "I",
-      "N",
+      "Y",
       "T",
+      "H",
+      "M",
       "E"
     ],
     [
-      "R",
-      "A",
-      "V",
+      "C",
+      "L",
       "E",
       null,
-      "G",
+      "I",
+      "S",
       "R",
       "A",
-      "A",
+      "E",
       "L"
     ],
     [
-      "O",
       "R",
+      "I",
+      "D",
+      "E",
+      null,
+      "T",
+      "E",
+      "R",
+      "R",
+      "E"
+    ],
+    [
       "A",
-      "N",
-      "G",
+      "M",
+      "I",
+      "T",
+      "I",
       "E",
       null,
       "P",
-      "L",
-      "I"
+      "C",
+      "V"
     ],
     [
-      "T",
-      "I",
       "N",
-      "D",
-      "E",
-      "R",
+      "A",
+      "P",
+      "A",
+      "L",
+      "M",
+      null,
+      "O",
+      "I",
+      "E"
+    ],
+    [
       null,
       "T",
+      "E",
+      "T",
+      "E",
+      "E",
+      null,
+      "N",
       "E",
       "R"
-    ],
-    [
-      null,
-      "E",
-      "T",
-      "O",
-      "L",
-      "E",
-      null,
-      "E",
-      "R",
-      "E"
     ]
   ],
   "mots": [
@@ -130,8 +130,8 @@
       "row": 0,
       "col": 0,
       "length": 5,
-      "reponse": "AMANT",
-      "indice": "ou Celui qui a de l’amour pour une autre personne."
+      "reponse": "STAFF",
+      "indice": "Plâtre adjuvanté de glycérine ou autre liant et armé de toile de jute ou de tissu de…"
     },
     {
       "number": 1,
@@ -139,8 +139,8 @@
       "row": 0,
       "col": 0,
       "length": 3,
-      "reponse": "ARK",
-      "indice": "Interjection exprimant le dégoût devant une chose ou une idée."
+      "reponse": "SVP",
+      "indice": "S’il vous plaît."
     },
     {
       "number": 2,
@@ -148,8 +148,8 @@
       "row": 0,
       "col": 1,
       "length": 3,
-      "reponse": "MAE",
-      "indice": "Ministère des Affaires étrangères."
+      "reponse": "TIR",
+      "indice": "Action, art de tirer, de faire partir une arme de jet ou une arme à feu dans une…"
     },
     {
       "number": 3,
@@ -157,8 +157,8 @@
       "row": 0,
       "col": 2,
       "length": 3,
-      "reponse": "ADN",
-      "indice": "Molécule composée de nucléotides, porteuse de l'information génétique chez la plupart des…"
+      "reponse": "ADO",
+      "indice": "Adolescent."
     },
     {
       "number": 4,
@@ -166,8 +166,8 @@
       "row": 0,
       "col": 3,
       "length": 4,
-      "reponse": "NAZE",
-      "indice": "Qui ne vaut rien ; qui ne fonctionne pas."
+      "reponse": "FAIM",
+      "indice": "Sensation qui révèle l’envie ou le besoin de manger."
     },
     {
       "number": 5,
@@ -175,8 +175,8 @@
       "row": 0,
       "col": 4,
       "length": 6,
-      "reponse": "TRIPES",
-      "indice": "Plat à base de morceaux du système digestif, dans une sauce."
+      "reponse": "FLEURI",
+      "indice": "Qui est couvert de fleurs."
     },
     {
       "number": 6,
@@ -184,8 +184,8 @@
       "row": 0,
       "col": 6,
       "length": 4,
-      "reponse": "DEMO",
-      "indice": "Démonstration (du fonctionnement de quelque chose)."
+      "reponse": "ARDU",
+      "indice": "D’accès difficile."
     },
     {
       "number": 6,
@@ -193,8 +193,8 @@
       "row": 0,
       "col": 6,
       "length": 7,
-      "reponse": "DEPERIR",
-      "indice": "S’affaiblir graduellement jusqu’à l’anéantissement total."
+      "reponse": "ABATTRE",
+      "indice": "Mettre à bas ; jeter à terre ; faire tomber."
     },
     {
       "number": 7,
@@ -202,8 +202,8 @@
       "row": 0,
       "col": 7,
       "length": 3,
-      "reponse": "EMA",
-      "indice": "Agence européenne des médicaments, qui dépend de l’Union européenne."
+      "reponse": "ROG",
+      "indice": "« ?"
     },
     {
       "number": 8,
@@ -211,8 +211,8 @@
       "row": 0,
       "col": 8,
       "length": 3,
-      "reponse": "MOI",
-      "indice": "Pronom tonique de la première personne du singulier."
+      "reponse": "DIE",
+      "indice": "Petit morceau rectangulaire obtenu par découpe d’un wafer à partir duquel on fabrique un…"
     },
     {
       "number": 9,
@@ -220,8 +220,8 @@
       "row": 0,
       "col": 9,
       "length": 3,
-      "reponse": "OIE",
-      "indice": "Oiseau palmipède aquatique, apparenté au canard mais plus gros et plus grand, vivant à…"
+      "reponse": "USE",
+      "indice": "Il en fait trop, il ..."
     },
     {
       "number": 10,
@@ -229,8 +229,8 @@
       "row": 1,
       "col": 0,
       "length": 5,
-      "reponse": "RADAR",
-      "indice": "Système utilisant les ondes radio pour détecter et déterminer la distance ou la vitesse…"
+      "reponse": "VIDAL",
+      "indice": "Variante de Vital."
     },
     {
       "number": 11,
@@ -238,8 +238,8 @@
       "row": 1,
       "col": 6,
       "length": 4,
-      "reponse": "EMOI",
-      "indice": "Forte inquiétude."
+      "reponse": "BOIS",
+      "indice": "Substance dure et fibreuse des arbres."
     },
     {
       "number": 12,
@@ -247,8 +247,8 @@
       "row": 2,
       "col": 0,
       "length": 5,
-      "reponse": "KENZI",
-      "indice": "Langue nubienne parlée en Égypte."
+      "reponse": "PROIE",
+      "indice": "Animal vivant qu’un animal carnassier ravit pour le manger."
     },
     {
       "number": 13,
@@ -256,8 +256,8 @@
       "row": 2,
       "col": 6,
       "length": 4,
-      "reponse": "PAIE",
-      "indice": "Action de payer."
+      "reponse": "AGEE",
+      "indice": "Variante de Aggée."
     },
     {
       "number": 14,
@@ -265,8 +265,8 @@
       "row": 3,
       "col": 3,
       "length": 4,
-      "reponse": "EPEE",
-      "indice": "Arme offensive et défensive composée d’une longue lame affilée de section triangulaire…"
+      "reponse": "MUST",
+      "indice": "Devoir incontournable ; obligation sociale."
     },
     {
       "number": 15,
@@ -274,8 +274,8 @@
       "row": 3,
       "col": 5,
       "length": 7,
-      "reponse": "ETAGERE",
-      "indice": "Planche fixée horizontalement et destinée au rangement."
+      "reponse": "SYSTEME",
+      "indice": "Ensemble d’éléments, de concepts reliés, organisés en une structure."
     },
     {
       "number": 16,
@@ -283,8 +283,8 @@
       "row": 4,
       "col": 0,
       "length": 3,
-      "reponse": "TAD",
-      "indice": "Type abstrait de données"
+      "reponse": "ECO",
+      "indice": "Monnaie commune ouest-africaine dont le lancement est prévu pour 2027."
     },
     {
       "number": 16,
@@ -292,8 +292,8 @@
       "row": 4,
       "col": 0,
       "length": 5,
-      "reponse": "TAROT",
-      "indice": "Sorte de carte à jouer tarotée et marquée d’autres figures que les cartes ordinaires."
+      "reponse": "ECRAN",
+      "indice": "Tableau sur lequel on fait projeter l’image d’un objet, en particulier la surface blanche…"
     },
     {
       "number": 17,
@@ -301,8 +301,8 @@
       "row": 4,
       "col": 1,
       "length": 6,
-      "reponse": "AVARIE",
-      "indice": "Dommage survenu à un bâtiment ou aux marchandises dont il est chargé."
+      "reponse": "CLIMAT",
+      "indice": "Ensemble des statistiques décrivant les conditions météorologiques moyennes (température…"
     },
     {
       "number": 18,
@@ -310,8 +310,8 @@
       "row": 4,
       "col": 2,
       "length": 6,
-      "reponse": "DEVANT",
-      "indice": "À l’opposé de, vis-à-vis de, en face de."
+      "reponse": "OEDIPE",
+      "indice": "Personne qui trouve facilement le mot des énigmes ou la solution de questions obscures."
     },
     {
       "number": 19,
@@ -319,8 +319,8 @@
       "row": 4,
       "col": 4,
       "length": 6,
-      "reponse": "ETRIER",
-      "indice": "Chacun des anneaux ovales, de fer ou d’autre métal, suspendus de chaque côté de la selle…"
+      "reponse": "RYTHME",
+      "indice": "Nombre ; cadence ; mesure ; fréquence."
     },
     {
       "number": 20,
@@ -328,8 +328,8 @@
       "row": 4,
       "col": 7,
       "length": 6,
-      "reponse": "INAPTE",
-      "indice": "Qui n’est pas apte."
+      "reponse": "HARPON",
+      "indice": "Sorte de dard dont la pointe ou harpoise est accompagnée de crocs et dont on se sert…"
     },
     {
       "number": 21,
@@ -337,8 +337,8 @@
       "row": 4,
       "col": 8,
       "length": 6,
-      "reponse": "ETALER",
-      "indice": "Exposer en vente, dans une boutique ou dans quelque autre lieu, des marchandises, des…"
+      "reponse": "MERCIE",
+      "indice": "Royaume anglo-saxon du Haut Moyen Âge, occupant principalement le centre-ouest de…"
     },
     {
       "number": 22,
@@ -346,8 +346,8 @@
       "row": 4,
       "col": 9,
       "length": 6,
-      "reponse": "RELIRE",
-      "indice": "Lire de nouveau."
+      "reponse": "ELEVER",
+      "indice": "Mettre plus haut, porter plus haut, rendre plus haut."
     },
     {
       "number": 23,
@@ -355,8 +355,8 @@
       "row": 5,
       "col": 0,
       "length": 3,
-      "reponse": "AVE",
-      "indice": "Variante orthographique de avé."
+      "reponse": "CLE",
+      "indice": "Elle ouvre la porte"
     },
     {
       "number": 24,
@@ -364,8 +364,8 @@
       "row": 5,
       "col": 4,
       "length": 6,
-      "reponse": "SAINTE",
-      "indice": "Femme ayant vécu une vie pure, souverainement parfaite et bienheureuse, et généralement…"
+      "reponse": "ISRAEL",
+      "indice": "Descendance de Jacob."
     },
     {
       "number": 25,
@@ -373,8 +373,8 @@
       "row": 6,
       "col": 0,
       "length": 4,
-      "reponse": "RAVE",
-      "indice": "Nom commun à plusieurs espèces de plantes potagères cultivées pour leur racine — (voir…"
+      "reponse": "RIDE",
+      "indice": "Pli de la peau qui se produit sur le visage, sur les mains, et qui est ordinairement…"
     },
     {
       "number": 26,
@@ -382,8 +382,8 @@
       "row": 6,
       "col": 3,
       "length": 4,
-      "reponse": "ENDO",
-      "indice": "Endoscopie (examen réalisé avec un endoscope)."
+      "reponse": "ETAT",
+      "indice": "Écriture de État avec omission du signe diacritique de la capitale."
     },
     {
       "number": 27,
@@ -391,8 +391,8 @@
       "row": 6,
       "col": 5,
       "length": 5,
-      "reponse": "GRAAL",
-      "indice": "Vase."
+      "reponse": "TERRE",
+      "indice": "Notre planète"
     },
     {
       "number": 28,
@@ -400,8 +400,8 @@
       "row": 7,
       "col": 0,
       "length": 6,
-      "reponse": "ORANGE",
-      "indice": "Fruit de l’oranger, agrume de couleur orangée et de forme sphérique, composé d’une écorce…"
+      "reponse": "AMITIE",
+      "indice": "Lien sincère entre deux personnes"
     },
     {
       "number": 29,
@@ -409,8 +409,8 @@
       "row": 7,
       "col": 4,
       "length": 3,
-      "reponse": "GEL",
-      "indice": "Solidification de l’eau en glace."
+      "reponse": "ILE",
+      "indice": "Espace de terre entouré d’eau de tous côtés."
     },
     {
       "number": 30,
@@ -418,8 +418,8 @@
       "row": 7,
       "col": 7,
       "length": 3,
-      "reponse": "PLI",
-      "indice": "Double qu’on fait à une étoffe, à du linge, à du papier, etc., en rabattant une partie…"
+      "reponse": "PCV",
+      "indice": "Appel téléphonique où l'appelé accepte de payer à la place de l'appelant."
     },
     {
       "number": 31,
@@ -427,8 +427,8 @@
       "row": 8,
       "col": 0,
       "length": 6,
-      "reponse": "TINDER",
-      "indice": "Nom d’une application destinée à faciliter les rencontres amoureuses."
+      "reponse": "NAPALM",
+      "indice": "Substance à base d’essence gélifiée, habituellement utilisée dans les bombes incendiaires…"
     },
     {
       "number": 32,
@@ -436,8 +436,8 @@
       "row": 8,
       "col": 7,
       "length": 3,
-      "reponse": "TER",
-      "indice": "Une troisième fois."
+      "reponse": "OIE",
+      "indice": "Oiseau palmipède aquatique, apparenté au canard mais plus gros et plus grand, vivant à…"
     },
     {
       "number": 33,
@@ -445,8 +445,8 @@
       "row": 9,
       "col": 1,
       "length": 5,
-      "reponse": "ETOLE",
-      "indice": "Ornement sacerdotal qui consiste dans une bande d’étoffe, chargée de trois croix et qui…"
+      "reponse": "TETEE",
+      "indice": "Ce qu’un enfant tète en une fois."
     },
     {
       "number": 34,
@@ -454,12 +454,12 @@
       "row": 9,
       "col": 7,
       "length": 3,
-      "reponse": "ERE",
-      "indice": "Abréviation d’escadre."
+      "reponse": "NER",
+      "indice": "Personne sans emploi (chômeur ou inactif) avant la retraite."
     }
   ],
   "mots_non_places": [],
   "remplissage": 84.0,
   "niveau": "moyen",
-  "date": "2026-11-01"
+  "date": "2026-12-01"
 }
